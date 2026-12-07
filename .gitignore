@@ -16,3 +16,8 @@ client/
 
 # Codex hook wiring written by impeccable: absolute paths for this machine only
 .codex/
+
+# Secrets: set these in the host's variables instead
+.env
+.env.*
+!.env.example
